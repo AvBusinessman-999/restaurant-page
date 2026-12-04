@@ -1,0 +1,14 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #0f0d0c; color: #f5f0eb; font-family: system-ui, sans-serif; min-height: 100vh; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 20px 8%; background: #171412; border-bottom: 1px solid #2e2723; }
+.brand { font-weight: 800; letter-spacing: 2px; color: #d97706; }
+nav { display: flex; gap: 12px; }
+.tab-btn { background: transparent; color: #a89f96; border: 1px solid #2e2723; padding: 8px 18px; border-radius: 6px; cursor: pointer; font-weight: 600; transition: 0.2s; }
+.tab-btn:hover, .tab-btn.active { background: #d97706; color: #0f0d0c; border-color: #d97706; }
+main { max-width: 860px; margin: 48px auto; padding: 0 20px; }
+.card { background: #171412; border: 1px solid #2e2723; border-radius: 12px; padding: 28px; margin-bottom: 18px; }
+h1 { font-size: 2.2rem; margin-bottom: 12px; color: #fff; }
+h2 { color: #d97706; margin-bottom: 8px; }
+p { color: #c7beb5; line-height: 1.6; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 20px; }
+.price { color: #d97706; font-weight: 700; margin-top: 8px; display: block; }
